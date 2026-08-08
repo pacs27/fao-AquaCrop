@@ -5560,7 +5560,7 @@ def WriteEvaluationData(DAP):
         f"{GetSumWaBal_Biomass():10.3f}{Bfield:10.3f}{Bstd:10.3f}"
         f"{SWCi:8.1f}{SWCfield:8.1f}{SWCstd:8.1f}"
     )
-    fEval_write_bulk(line)
+    fEval_write_bulk([line])
 
 def SWCZsoil(Zsoil):
     compi = 0

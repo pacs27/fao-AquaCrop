@@ -275,7 +275,7 @@ def WriteAssessmentSimulation(StrNr, totalnameEvalStat, TheProjectType, RangeMin
                 f"      "
                 f"{ArrayObsSim[Nri - 1].DDi:2d}"
                 f" "
-                f"{NameMonth(ArrayObsSim[Nri - 1].MMi).strip()}"
+                f"{NameMonth[ArrayObsSim[Nri - 1].MMi - 1].strip()}"
                 f" "
                 f"{YearString.rstrip()}"
             )
@@ -330,7 +330,7 @@ def WriteAssessmentSimulation(StrNr, totalnameEvalStat, TheProjectType, RangeMin
                 f"      "
                 f"{ArrayObsSim[Nri - 1].DDi:2d}"
                 f" "
-                f"{NameMonth(ArrayObsSim[Nri - 1].MMi).strip()}"
+                f"{NameMonth[ArrayObsSim[Nri - 1].MMi - 1].strip()}"
                 f" "
                 f"{YearString.rstrip()}"
             )
@@ -385,7 +385,7 @@ def WriteAssessmentSimulation(StrNr, totalnameEvalStat, TheProjectType, RangeMin
                 f"      "
                 f"{ArrayObsSim[Nri - 1].DDi:2d}"
                 f" "
-                f"{NameMonth(ArrayObsSim[Nri - 1].MMi).strip()}"
+                f"{NameMonth[ArrayObsSim[Nri - 1].MMi - 1].strip()}"
                 f" "
                 f"{YearString.rstrip()}"
             )
